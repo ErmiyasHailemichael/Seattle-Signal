@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef, useMemo, useCallback } from 'react';
+import { useState, useRef, useMemo, useCallback, useEffect } from 'react';
 import Map, { Marker, MapRef } from 'react-map-gl/mapbox';
 import 'mapbox-gl/dist/mapbox-gl.css';
 import Supercluster from 'supercluster';
@@ -13,11 +13,14 @@ const LABEL_MIN_ZOOM = 11;
 
 type NearMeResult = { landmark: Landmark; distanceMiles: number };
 type LandmarkPointProps = { landmarkId: string };
+type Banner = { text: string; tone: 'warning' | 'error' };
 
 export default function Home() {
   const [selected, setSelected] = useState<Landmark | null>(null);
   const [nearMeResults, setNearMeResults] = useState<NearMeResult[] | null>(null);
   const [locationError, setLocationError] = useState<string | null>(null);
+  const [mapLoadError, setMapLoadError] = useState(false);
+  const [isOffline, setIsOffline] = useState(false);
   const [viewState, setViewState] = useState({
     longitude: -122.3321,
     latitude: 47.6062,
@@ -26,6 +29,18 @@ export default function Home() {
   const [bounds, setBounds] = useState<[number, number, number, number] | null>(null);
 
   const mapRef = useRef<MapRef>(null);
+
+  useEffect(() => {
+    const handleOffline = () => setIsOffline(true);
+    const handleOnline = () => setIsOffline(false);
+    setIsOffline(!navigator.onLine);
+    window.addEventListener('offline', handleOffline);
+    window.addEventListener('online', handleOnline);
+    return () => {
+      window.removeEventListener('offline', handleOffline);
+      window.removeEventListener('online', handleOnline);
+    };
+  }, []);
 
   const clusterIndex = useMemo(() => {
     const index = new Supercluster<LandmarkPointProps>({ radius: 60, maxZoom: 16 });
@@ -86,12 +101,33 @@ export default function Home() {
           zoom: 13,
         }));
       },
-      () => {
-        setLocationError('Location access denied — showing all spots instead.');
+      (error) => {
         setNearMeResults(null);
-      }
+        switch (error.code) {
+          case error.PERMISSION_DENIED:
+            setLocationError('Location access denied — showing all spots instead.');
+            break;
+          case error.POSITION_UNAVAILABLE:
+            setLocationError("Couldn't determine your location — try again in a moment.");
+            break;
+          case error.TIMEOUT:
+            setLocationError('Location request timed out — try again.');
+            break;
+          default:
+            setLocationError('Something went wrong getting your location.');
+        }
+      },
+      { timeout: 10000, maximumAge: 60000 }
     );
   };
+
+  const banner: Banner | null = isOffline
+    ? { text: "You're offline — the map and location features may not work until you reconnect.", tone: 'error' }
+    : mapLoadError
+    ? { text: 'The map failed to load. Check your connection and refresh the page.', tone: 'error' }
+    : locationError
+    ? { text: locationError, tone: 'warning' }
+    : null;
 
   return (
     <div style={{ height: '100vh', width: '100vw' }}>
@@ -103,6 +139,10 @@ export default function Home() {
           updateBounds();
         }}
         onLoad={updateBounds}
+        onError={(e) => {
+          console.error('Mapbox error:', e);
+          setMapLoadError(true);
+        }}
         mapboxAccessToken={process.env.NEXT_PUBLIC_MAPBOX_TOKEN}
         style={{ width: '100%', height: '100%' }}
         mapStyle="mapbox://styles/mapbox/streets-v12"
@@ -236,7 +276,7 @@ export default function Home() {
         📍 Near Me
       </button>
 
-      {locationError && (
+      {banner && (
         <div
           style={{
             position: 'fixed',
@@ -244,15 +284,15 @@ export default function Home() {
             right: 16,
             left: 16,
             zIndex: 20,
-            background: '#fff3e0',
-            color: '#7a4a00',
+            background: banner.tone === 'error' ? '#fdecea' : '#fff3e0',
+            color: banner.tone === 'error' ? '#b3261e' : '#7a4a00',
             padding: '10px 14px',
             borderRadius: '8px',
             fontSize: '13px',
             boxShadow: '0 2px 8px rgba(0,0,0,0.15)',
           }}
         >
-          {locationError}
+          {banner.text}
         </div>
       )}
 
