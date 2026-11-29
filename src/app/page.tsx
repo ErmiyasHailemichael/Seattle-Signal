@@ -20,7 +20,9 @@ export default function Home() {
   const [nearMeResults, setNearMeResults] = useState<NearMeResult[] | null>(null);
   const [locationError, setLocationError] = useState<string | null>(null);
   const [mapLoadError, setMapLoadError] = useState(false);
-  const [isOffline, setIsOffline] = useState(false);
+    const [isOffline, setIsOffline] = useState(() =>
+    typeof navigator !== 'undefined' ? !navigator.onLine : false
+  );
   const [viewState, setViewState] = useState({
     longitude: -122.3321,
     latitude: 47.6062,
@@ -33,7 +35,6 @@ export default function Home() {
   useEffect(() => {
     const handleOffline = () => setIsOffline(true);
     const handleOnline = () => setIsOffline(false);
-    setIsOffline(!navigator.onLine);
     window.addEventListener('offline', handleOffline);
     window.addEventListener('online', handleOnline);
     return () => {
