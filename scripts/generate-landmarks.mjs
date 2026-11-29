@@ -2,18 +2,18 @@ const apiKey = process.env.GOOGLE_PLACES_API_KEY;
 
 // Edit this list: id (slug, used in URLs/keys), query (what to search), category
 const entries = [
-  { id: 'nordic-museum', query: 'Nordic Museum, Seattle', category: 'landmark' },
-  { id: 'wing-luke-museum', query: 'Wing Luke Museum, Seattle', category: 'historic' },
-  { id: 'panama-hotel', query: 'Panama Hotel, Seattle', category: 'historic' },
-  { id: 'westlake-park', query: 'Westlake Park, Seattle', category: 'park' },
-  { id: 'ravenna-park', query: 'Ravenna Park, Seattle', category: 'park' },
-  { id: 'matthews-beach-park', query: 'Matthews Beach Park, Seattle', category: 'park' },
-  { id: 'jefferson-park', query: 'Jefferson Park, Beacon Hill, Seattle', category: 'park' },
-  { id: 'log-house-museum', query: 'Log House Museum, Seattle', category: 'historic' },
-  { id: 'duwamish-head', query: 'Duwamish Head, Seattle', category: 'viewpoint' },
-  { id: 'madison-park-beach', query: 'Madison Park Beach, Seattle', category: 'park' },
-  { id: 'leschi-park', query: 'Leschi Park, Seattle', category: 'park' },
-  { id: 'montlake-cut', query: 'Montlake Cut, Seattle', category: 'landmark' },
+  { id: 'jose-rizal-park', query: 'Jose Rizal Park, Seattle', category: 'viewpoint' },
+  { id: 'el-centro-de-la-raza', query: 'El Centro de la Raza, Seattle', category: 'historic' },
+  { id: 'kubota-garden', query: 'Kubota Garden, Seattle', category: 'park' },
+  { id: 'camp-long', query: 'Camp Long, Seattle', category: 'park' },
+  { id: 'luna-park', query: 'Luna Park ruins, West Seattle', category: 'landmark' },
+  { id: 'hiawatha-park', query: 'Hiawatha Park, Seattle', category: 'park' },
+  { id: 'laurelhurst-park', query: 'Laurelhurst Park, Seattle', category: 'park' },
+  { id: 'maple-leaf-reservoir-park', query: 'Maple Leaf Reservoir Park, Seattle', category: 'park' },
+  { id: 'northgate-mall', query: 'Northgate Mall, Seattle', category: 'landmark' },
+  { id: 'south-park-bridge', query: 'South Park Bridge, Seattle', category: 'landmark' },
+  { id: 'genesee-park', query: 'Genesee Park, Seattle', category: 'park' },
+  { id: 'commodore-park', query: 'Commodore Park, Seattle', category: 'park' },
 ];
 
 function slugEscape(str) {
