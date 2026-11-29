@@ -649,4 +649,112 @@ export const landmarks: Landmark[] = [
     description:
       "A half-mile channel connecting Lake Union to Lake Washington, dug by hand starting in 1909 and completed in 1916 — lowering Lake Washington's level by 9 feet in the process. It's crossed by the historic Montlake Bridge and is the site of Seattle's Opening Day boat parade each May.",
   },
+    {
+    id: 'jose-rizal-park',
+    name: 'Dr. Jose Rizal Park',
+    category: 'viewpoint',
+    coordinates: { lat: 47.592312899999996, lng: -122.31784590000001 },
+    address: '1007 12th Ave S, Seattle, WA 98144, USA',
+    description:
+      'Public green space with views of the bay & downtown plus a small playground & dog off-leash area.',
+  },
+  {
+    id: 'el-centro-de-la-raza',
+    name: 'El Centro de la Raza (The Center of People of All Races)',
+    category: 'historic',
+    coordinates: { lat: 47.580286, lng: -122.311447 },
+    address: '2524 16th Ave S, Seattle, WA 98144, USA',
+    description:
+      "Housed in the former Beacon Hill Elementary School, which Latino and Chicano activists occupied in 1972 to demand it be used for community services rather than left vacant. The three-month occupation, led by Roberto Maestas, ended with the city leasing them the building for $1 a year — it's been a hub for the community ever since.",
+  },
+  {
+    id: 'kubota-garden',
+    name: 'Kubota Garden',
+    category: 'park',
+    coordinates: { lat: 47.5129555, lng: -122.2661745 },
+    address: '9817 55th Ave S, Seattle, WA 98118, USA',
+    description:
+      'Hilly 20-acre Japanese-style garden dating to 1927, with flowers, ponds, waterfalls & a moon bridge.',
+  },
+  {
+    id: 'camp-long',
+    name: 'Camp Long',
+    category: 'park',
+    coordinates: { lat: 47.5556468, lng: -122.37513100000001 },
+    address: '5200 35th Ave SW Dawson, Seattle, WA 98126, USA',
+    description:
+      'Forested ropes course facility featuring both low & high platforms, bridges, swings & wobbly steps.',
+  },
+  {
+    id: 'luna-park',
+    name: 'Luna Park',
+    category: 'landmark',
+    coordinates: { lat: 47.5952493, lng: -122.38746560000001 },
+    address: 'Alki Ave SW &, Harbor Ave SW, Seattle, WA 98116, USA',
+    description:
+      'The only visible remnant of Luna Park, a 12-acre amusement park built on pilings over Elliott Bay in 1907 and nicknamed the "Coney Island of the West." The park closed in 1913 amid scandal and competition, though its saltwater natatorium building stood until burning down in 1931. At low tide, you can still spot the old wooden pilings that once held it up.',
+  },
+  {
+    id: 'hiawatha-park',
+    name: 'Hiawatha Playfield',
+    category: 'park',
+    coordinates: { lat: 47.578077, lng: -122.38531299999998 },
+    address: '2700 California Ave SW, Seattle, WA 98116, USA',
+    description:
+      'Green space featuring a community center, wading pool & several playing fields & courts.',
+  },
+  {
+    id: 'laurelhurst-park',
+    name: 'Laurelhurst Park',
+    category: 'park',
+    coordinates: { lat: 47.6601159, lng: -122.2779859 },
+    address: '4544 NE 41st St, Seattle, WA 98105, USA',
+    description:
+      "A neighborhood park on a peninsula jutting into Union Bay, acquired by Seattle's Parks Department in 1927. The adjacent Laurelhurst Beach Club, open only to neighborhood residents, dates back even earlier, to 1923.",
+  },
+  {
+    id: 'maple-leaf-reservoir-park',
+    name: 'Maple Leaf Reservoir Park',
+    category: 'park',
+    coordinates: { lat: 47.6898896, lng: -122.31519619999999 },
+    address: '1020 NE 82nd St, Seattle, WA 98115, USA',
+    description:
+      'This 16-acre neighborhood park offers a unique play area, plus pathways & athletic fields & courts.',
+  },
+  {
+    id: 'northgate-mall',
+    name: 'The District at Northgate',
+    category: 'landmark',
+    coordinates: { lat: 47.706122699999995, lng: -122.32586490000001 },
+    address: '401 NE Northgate Way, Seattle, WA 98125, USA',
+    description:
+      'Indoor shopping mall with department stores, a play area & a couple dozen eateries.',
+  },
+  {
+    id: 'south-park-bridge',
+    name: 'South Park Bridge',
+    category: 'landmark',
+    coordinates: { lat: 47.5294652, lng: -122.3143904 },
+    address: '16th Ave S, Seattle, WA 98108, USA',
+    description:
+      "A drawbridge over the Duwamish Waterway connecting South Park to Georgetown. The original 1931 bridge was closed in 2010 due to its deteriorating condition, cutting the neighborhood off and causing real hardship for residents, until a replacement — built using salvaged pieces of the old bridge — opened in 2014.",
+  },
+  {
+    id: 'genesee-park',
+    name: 'Genesee Park and Playfield',
+    category: 'park',
+    coordinates: { lat: 47.5655918, lng: -122.2785452 },
+    address: '4316 S Genesee St, Seattle, WA 98118, USA',
+    description:
+      'An expansive, grassy park with soccer fields, walking trails, picnic sites, dog area & playground.',
+  },
+  {
+    id: 'commodore-park',
+    name: 'Commodore Park',
+    category: 'park',
+    coordinates: { lat: 47.665324899999995, lng: -122.4001468 },
+    address: '3330 W Commodore Way, Seattle, WA 98107, USA',
+    description:
+      'Petite city park with grassy hills, benches & a waterfront promenade with scenic canal views.',
+  },
 ];
