@@ -757,4 +757,112 @@ export const landmarks: Landmark[] = [
     description:
       'Petite city park with grassy hills, benches & a waterfront promenade with scenic canal views.',
   },
+    {
+    id: 'frye-art-museum',
+    name: 'Frye Art Museum',
+    category: 'landmark',
+    coordinates: { lat: 47.6071992, lng: -122.32414700000001 },
+    address: '704 Terry Ave, Seattle, WA 98104, USA',
+    description:
+      '19th- & 20th-century works by American & European painters plus a range of rotating exhibitions.',
+  },
+  {
+    id: 'volunteer-park-conservatory',
+    name: 'Volunteer Park Conservatory',
+    category: 'landmark',
+    coordinates: { lat: 47.632123, lng: -122.31572800000001 },
+    address: '1400 E Galer St, Seattle, WA 98112, USA',
+    description:
+      'Historic Victorian-style greenhouse featuring unique plants, a gift shop & special events.',
+  },
+  {
+    id: 'ballard-avenue-historic-district',
+    name: 'Ballard Avenue Historic District',
+    category: 'historic',
+    coordinates: { lat: 47.6689593, lng: -122.38552980000001 },
+    address: '2208 NW Market St, Seattle, WA 98107, USA',
+    description:
+      "A four-block stretch of Ballard's original Main Street, designated in 1976 as Seattle's first historic district outside Pioneer Square. The brick buildings date mostly from 1890–1930 and reflect the neighborhood's Scandinavian industrial roots.",
+  },
+  {
+    id: 'madrona-park',
+    name: 'Madrona Park',
+    category: 'park',
+    coordinates: { lat: 47.6102275, lng: -122.28343419999999 },
+    address: '853 Lake Washington Blvd, Seattle, WA 98122, USA',
+    description:
+      'A wooded hillside slopes down to a swimming beach at this Lake Washington park with a jogging trail.',
+  },
+  {
+    id: 'university-bridge',
+    name: 'University Bridge',
+    category: 'landmark',
+    coordinates: { lat: 47.6530136, lng: -122.3201849 },
+    address: 'Roosevelt Way NE, Seattle, WA 98105, USA',
+    description:
+      "A double-leaf bascule bridge carrying traffic across the Ship Canal since 1919, connecting Eastlake to the University District. It's one of the few movable bridges in the Western Hemisphere still crossed by trolleybuses, and on hot days it gets doused with water to keep its steel from expanding and jamming.",
+  },
+  {
+    id: 'good-shepherd-center',
+    name: 'Good Shepherd Center',
+    category: 'historic',
+    coordinates: { lat: 47.664096799999996, lng: -122.33116909999998 },
+    address: '4649 Sunnyside Ave N, Seattle, WA 98103, USA',
+    description:
+      "Built in 1907 as a Catholic home for girls, run by the Sisters of the Good Shepherd until it closed in 1973. Neighbors fought off a plan to turn it into a shopping center, and the city bought the building instead — today it's a community hub with artist housing, a performance space in the old chapel, and the Wallingford Senior Center.",
+  },
+  {
+    id: 'licton-springs-park',
+    name: 'Licton Springs Park',
+    category: 'park',
+    coordinates: { lat: 47.698540099999995, lng: -122.3385591 },
+    address: '9536 Ashworth Ave N, Seattle, WA 98103, USA',
+    description:
+      "A small park marking 'liq'təd' ('painted waters'), a Duwamish healing site where people built sweat lodges and bathed in the mineral springs long before Seattle existed. The city later ran a spa here from the 1930s to the 1960s; in 2019, the spring became Seattle's first landmark designated specifically for its Native cultural significance.",
+  },
+  {
+    id: 'schmitz-preserve-park',
+    name: 'Schmitz Preserve Park',
+    category: 'park',
+    coordinates: { lat: 47.574560899999994, lng: -122.4005692 },
+    address: '5551 SW Admiral Wy, Seattle, WA 98116, USA',
+    description:
+      'Tranquil, 53.1-acre park with hiking paths & nature watching among old-growth forest.',
+  },
+  {
+    id: 'daybreak-star-cultural-center',
+    name: 'Daybreak Star Indian Cultural Center',
+    category: 'historic',
+    coordinates: { lat: 47.668018499999995, lng: -122.41808189999999 },
+    address: '5011 Bernie Whitebear Way, Seattle, WA 98199, USA',
+    description:
+      "Built inside Discovery Park after Native American activists, led by Bernie Whitebear, occupied the former Fort Lawton site in 1970 to reclaim land for their community. It opened in 1977 — the first time Seattle had officially dedicated public land for Native use since its founding — and still hosts pow wows, art, and community programs today.",
+  },
+  {
+    id: 'fauntleroy-ferry-terminal',
+    name: 'Fauntleroy Terminal',
+    category: 'landmark',
+    coordinates: { lat: 47.523199999999996, lng: -122.39547999999998 },
+    address: '4829 SW Barton St, Seattle, WA 98136, USA',
+    description:
+      "A 1950s-era ferry dock serving the 'Triangle Route' between West Seattle, Southworth, and Vashon Island — nearly 3 million riders a year pass through here. It's the smallest, oldest terminal in the Washington State Ferries system and is currently slated for replacement.",
+  },
+  {
+    id: 'me-kwa-mooks-park',
+    name: 'Me-Kwa-Mooks Park',
+    category: 'park',
+    coordinates: { lat: 47.5637293, lng: -122.40589279999999 },
+    address: '4430 Beach Dr SW, Seattle, WA 98116, USA',
+    description:
+      'Minimally developed park with views of Puget Sound, trails & a variety of birds & other wildlife.',
+  },
+  {
+    id: 'the-showbox',
+    name: 'The Showbox',
+    category: 'historic',
+    coordinates: { lat: 47.6085565, lng: -122.33932689999999 },
+    address: '1426 1st Ave, Seattle, WA 98101, USA',
+    description:
+      "Opened in 1939 near Pike Place Market as a jazz-era dance hall, the Showbox has hosted iconic acts across nearly every genre for over 80 years, from the jazz era through grunge. In 2018, a developer's plan to demolish it for a tower sparked a 'Save the Showbox' campaign that drew 90,000 petition signatures, and the building was officially landmarked in 2019.",
+  },
 ];
